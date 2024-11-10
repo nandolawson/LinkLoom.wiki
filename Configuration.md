@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD041 -->
+
 There are two files which needs to be configurated: [`links.json`](https://github.com/nandolawson/LinkLoom/blob/main/config/links.json) and [`meta.json`](https://github.com/nandolawson/LinkLoom/blob/main/config/meta.json). These files are in the config folder.
 
 ### links.json
@@ -19,6 +21,14 @@ Put some URLs and the corresponding information in this format:
 ]
 ```
 
+|Value|Explanation|
+|-|-|
+|url|Link to a website|
+|text|Text displayed on LinkLoom|
+|icon|Any icon from [Font Awesome](https://fontawesome.com/)|
+
+[Font Awesome](https://fontawesome.com/) is an icon library which includes logos for many big services and companies. There are also many standard icons there.
+
 ### meta.json
 
 Pretty easy:
@@ -33,9 +43,16 @@ Pretty easy:
 }
 ```
 
+|Value|Explanation|
+|-|-|
+|favicon|The icon displayed in browser tabs|
+|language|Language used for the credits|
+|name|Your name|
+|picture|The title displayed in browser tabs|
+
 All available languages can be found in [`this file`](https://github.com/nandolawson/LinkLoom/blob/main/scripts/meta.js).
 
-## Theme configuration
+## Theming
 
 There is [`theme.json`](https://github.com/nandolawson/LinkLoom/blob/main/config/theme.json), which is located in the config folder, and the wallpaper config files, which are located in a subfolder of the config folder called wallpaper.
 
@@ -54,18 +71,31 @@ This file looks like this:
 
 All values (except for wallpaper) should be color codes as hexadecimal values. Here is a explanation for every of them:
 
-- _`accent`_ is for the color of the text and for highlighted buttons
-- _`background`_ is the color of the background
-- _`button`_ is the color of the buttons
-- _`wallpapers`_ sets the animated wallpaper or even multiple at once
+|Value|Explanation|
+|-|-|
+|accent|Text & highlighted buttons color|
+|background|Background color|
+|button|Button color|
+|wallpapers|Wallpapers / background animations|
 
 Available wallpapers are:
-- _`brokenglass`
-- _`characterdrift`
-- _`gradient`
-- _`particledrift`
 
-### particledrift.json
+- brokenglass
+- characterdrift
+- gradient
+- particledrift
+
+It is also possible to use multiple wallpapers at once. Example:
+
+```json
+    "wallpapers": ["gradient", "particledrift"]
+```
+
+### Wallpapers
+
+Each wallpaper has its own configuration, which has the same name but ends with _.json_.
+
+#### particledrift.json
 
 ```json
 {
@@ -76,4 +106,4 @@ Available wallpapers are:
 }
 ```
 
-All the values (except for amount) are hexadecimal color codes. They are there to determine the colors of the particles. amount sets the number of particles getting generated.
+All the values (except for _amount_) are hexadecimal color codes. They are there to determine the colors of the particles. _amount_ sets the number of particles getting generated.

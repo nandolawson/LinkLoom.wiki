@@ -1,8 +1,20 @@
+<!-- markdownlint-disable MD041 -->
+
 Basically, LinkLoom can be hosted on any web server. Here are a few other ways it can be deployed:
 
 ### GitHub Pages
 
 The repository must be forked and LinkLoom configured. How to configure can be found in the section below. Then GitHub Pages must be activated and pointed to the master branch. Also, GitHub Actions need to be enabled.
+
+### Vercel
+
+> 💡 Easiest method to set up LinkLoom
+
+Click on [this link](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fnandolawson%2FLinkLoom&project-name=LinkLoom&repository-name=LinkLoom) and follow the instructions.
+
+### Netlify
+
+Click on [this link](https://app.netlify.com/start/deploy?repository=https://github.com/nandolawson/LinkLoom/?utm_source=LinkLoom) and follow the instructions.
 
 ### Docker
 
