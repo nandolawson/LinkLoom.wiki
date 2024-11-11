@@ -35,6 +35,7 @@ Pretty easy:
 
 ```json
 {
+    "about". "A small description"
     "favicon": "https://url/to/favicon",
     "language": "english",
     "name": "Your name",
@@ -45,6 +46,7 @@ Pretty easy:
 
 |Value|Explanation|
 |-|-|
+|about|A small description about you|
 |favicon|The icon displayed in browser tabs|
 |language|Language used for the credits|
 |name|Your name|
