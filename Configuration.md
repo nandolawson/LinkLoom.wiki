@@ -102,10 +102,12 @@ Each wallpaper has its own configuration, which has the same name but ends with 
 ```json
 {
     "amount": 15,
-    "particle1": "#181818",
-    "particle2": "#3c3c3c",
-    "particle3": "#606060"
+        "possibleColors": [
+        "#181818",
+        "#3c3c3c",
+        "#606060"
+    ]
 }
 ```
 
-All the values (except for _amount_) are hexadecimal color codes. They are there to determine the colors of the particles. _amount_ sets the number of particles getting generated.
+All the values (except for _amount_) are hexadecimal color codes. They are there to determine the colors of the particles. There is no set number of colors that can be used. _amount_ sets the number of particles getting generated.
