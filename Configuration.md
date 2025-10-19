@@ -130,6 +130,36 @@ Each wallpaper has its own configuration, which has the same name but ends with 
 
 The values in _possibleColors_ are hexadecimal color codes. They are there to determine the colors of the glass. There is no set number of colors that can be used. _amount_ sets the number of particles getting generated. _size sets the size of the glass.
 
+#### characterdrift
+´´´json
+{
+    "amount": 30,
+    "characters": [
+        "📎",
+        "🖇️",
+        "🔗"
+    ],
+    "possibleColors": [
+        "#ffffff",
+        "#dfffd6"
+    ],
+    "size": 2
+}
+´´´
+
+_amount_ defines the number of characters that appear on the screen, while _characters_ contains all possible characters (or emojis). There is no fixed number of possible characters. With _possibleColors_ you can choose their color. There is also no fixed number here. Finally, _size_ describes how large the characters should be.
+
+#### gradient
+
+```json
+{
+    "colors": ["#000000", "#101010"],
+    "rotation": "45"
+}
+```
+
+_colors_ must contain two colors to represent the gradient. _rotation_ is the degree of the gradient.
+
 #### particledrift
 
 ```json
