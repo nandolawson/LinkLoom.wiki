@@ -35,7 +35,7 @@ Pretty easy:
 
 ```json
 {
-    "about". "A small description"
+    "about": "A small description"
     "favicon": "https://url/to/favicon",
     "language": "english",
     "name": "Your name",
@@ -97,7 +97,40 @@ It is also possible to use multiple wallpapers at once. Example:
 
 Each wallpaper has its own configuration, which has the same name but ends with _.json_.
 
-#### particledrift.json
+#### brokenglass
+
+```json
+{
+    "amount": 20,
+    "possible_colors": [
+      "#ffffff",
+      "#f8a5a5",
+      "#f8c8d8",
+      "#6fcf97",
+      "#80e0a7",
+      "#48c6ef",
+      "#f8a5a5",
+      "#f9c7a5",
+      "#ffddc1",
+      "#80aaff",
+      "#ff9a8b",
+      "#b4f0a0",
+      "#b1e1fc",
+      "#ffffff",
+      "#d3f8e2",
+      "#74a9d8",
+      "#e6e6fa",
+      "#b8c2cc",
+      "#dfffd6",
+      "#f0e5d8"
+    ],
+    "size": 25
+}
+```
+
+The values in _possibleColors_ are hexadecimal color codes. They are there to determine the colors of the glass. There is no set number of colors that can be used. _amount_ sets the number of particles getting generated. _size sets the size of the glass.
+
+#### particledrift
 
 ```json
 {
