@@ -82,10 +82,10 @@ All values (except for wallpaper) should be color codes as hexadecimal values. H
 
 Available wallpapers are:
 
-- brokenglass
-- characterdrift
-- gradient
-- particledrift
+- [brokenglass](#brokenglass)
+- [characterdrift](#characterdrift)
+- [gradient](#gradient)
+- [particledrift](#particledrift)
 
 It is also possible to use multiple wallpapers at once. Example:
 
