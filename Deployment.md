@@ -18,7 +18,7 @@ Click on [this link](https://app.netlify.com/start/deploy?repository=https://git
 
 ### Docker
 
-Since Docker is perfect for self-hosted services, there is an image on [Docker Hub](https://hub.docker.com/r/nandolawson/linkloom) and [GitHub Container Repository](https://github.com/nandolawson/linkloom/pkgs/container/linkloom). It is based on the Caddy image and can be used in the same way as any Docker image. A simple test would be to start the image using:
+Since Docker is perfect for self-hosted services, there is an image on [Docker Hub](https://hub.docker.com/r/nandolawson/linkloom) and [GitHub Container Registry](https://github.com/nandolawson/linkloom/pkgs/container/linkloom). It is based on the Caddy image and can be used in the same way as any Docker image. A simple test would be to start the image using:
 
 ```sh
 docker run -d -p 5500:80 nandolawson/linkloom:latest
