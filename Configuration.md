@@ -21,7 +21,7 @@ Put some URLs and the corresponding information in this format:
 ]
 ```
 
-|Value|Explanation|
+|Key|Explanation|
 |-|-|
 |url|Link to a website|
 |text|Text displayed on LinkLoom|
@@ -44,13 +44,14 @@ Pretty easy:
 }
 ```
 
-|Value|Explanation|
+|Key|Explanation|
 |-|-|
 |about|A small description about you|
 |favicon|The icon displayed in browser tabs|
 |language|Language used for the credits|
 |name|Your name|
-|picture|The title displayed in browser tabs|
+|picture|The image to be displayed on the website|
+|title|The title displayed in browser tabs|
 
 All available languages can be found in [`this file`](https://github.com/nandolawson/LinkLoom/blob/main/scripts/meta.js).
 
@@ -73,7 +74,7 @@ This file looks like this:
 
 All values (except for wallpaper) should be color codes as hexadecimal values. Here is a explanation for every of them:
 
-|Value|Explanation|
+|Key|Explanation|
 |-|-|
 |accent|Text & highlighted buttons color|
 |background|Background color|
