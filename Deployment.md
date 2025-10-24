@@ -4,7 +4,7 @@ Basically, LinkLoom can be hosted on any web server. Here are a few other ways i
 
 ### GitHub Pages
 
-The repository must be forked and LinkLoom configured. How to configure can be found in the section below. Then GitHub Pages must be activated and pointed to the master branch. Also, GitHub Actions need to be enabled.
+The repository must be forked, GitHub Pages enabled, and GitHub Actions referenced. GitHub Actions must also be enabled. Then, LinkLoom must be configured. GitHub Pages should then automatically serve the page.
 
 ### Vercel
 
