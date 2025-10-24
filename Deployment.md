@@ -28,4 +28,4 @@ For further configuration options and information on how to use Docker, there is
 
 #### Compose
 
-The simplest way to use this project with Docker would be to use the [`Docker Compose file`](https://github.com/nandolawson/LinkLoom/blob/main/docker-compose.yml). It is important that the config folder and docker-compose.yml are in the same directory (other files are not needed). If this is the case, the container can be started using _`docker compose up -d`_.
+The simplest way to use this project with Docker would be to use the [`Docker Compose file`](https://github.com/nandolawson/LinkLoom/blob/main/docker-compose.yml). The container can be started using _`docker compose up -d`_.
